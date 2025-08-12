@@ -1,0 +1,232 @@
+.container-fluid {
+    padding: 5px;
+}
+
+/*Navbar */
+
+.navbar {
+    border-bottom: 1px solid grey;
+    margin-bottom: 20px;
+}
+
+.navbar-nav {
+    margin: auto;
+}
+
+.navbar-brand {
+    font-weight: bold;
+}
+
+.navbar-light .navbar-nav a.navbar-link {
+
+    color: gray;
+    letter-spacing: 1px;
+}
+
+/*dashboard*/
+
+.dashboard {
+padding: 0;
+width: 100%;
+display: block;
+}
+
+.dashboard h4{
+    font-size: 20px;
+}
+
+.dashboard span{
+    font-size: 40px;
+    display: block;
+    width: 100%;
+}
+
+.dashboard-box{
+    float: left;
+    background-color: #DFDFDf;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+    height: 130px;
+    width: 32%;
+    text-align: center;
+}
+
+.dashboard-box:nth-child(2){
+    margin-right: 1.5%;
+    margin-left: 1.5%;
+}
+
+#dashboard-lastdays{
+
+    background-color: #3476e2;
+}
+
+#dashboard-done{
+    background-color: green;
+
+}
+
+#dashboard-doing{
+    background-color: red;
+
+}
+
+/*botao adicionar*/
+
+.add-div{
+    background-color: rgb(169, 178, 255);
+    cursor: pointer;
+    display: inline-block;
+    color: rgb(48, 48, 48);
+    padding: 8px;
+    border-radius: 5px;
+    margin-right: 25px;
+
+}
+
+.fas.fa-plus{
+    color: white;
+    margin-right: 10px;
+    margin-left: 5px;
+}
+
+/*search*/
+
+.fas.fa-search{
+    position: absolute;
+    top: 12px;
+    right: 26px;
+    cursor: pointer;
+
+}
+
+/* FILTRO*/
+
+.filter-div{
+    margin-bottom: 15px;
+    padding: 0;
+}
+
+#filter {
+    display: inline-block;
+    width: 200px;
+    margin-left: 10px;
+}
+
+
+.search-div{
+    padding: 0px;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    display: inline-block;
+    position: relative;
+
+}
+
+/*lista de tarefas*/
+.list-div{
+    padding: 0;
+   
+}
+
+.task-list {
+    padding-left: 0;
+
+}
+
+.task-item{
+
+    list-style: none;
+    font-size: 20px;
+    height: 50px;
+    padding: 0 15px;
+    padding-top: 10px;
+    border-bottom: 1px dashed #ccc;
+}
+
+.task-item.done{
+    background-color: rgb(156, 192, 192);
+
+
+}
+
+.fas.fa-trash, .fas.fa-edit, .fas.fa-check{
+    cursor: pointer;
+    margin: 5px;
+    font-size: 20px;
+    float: right;
+}
+
+.fas.fa-trash{
+    color: red;
+}
+
+.fas.fa-edit{
+    color: green;
+}
+
+.fas.fa-check {
+    color: #ccc;
+}
+
+.done .fas.fa-check{
+    color: #3476e2;
+}
+
+/*rodapé */
+
+footer {
+    background-color: grey;
+    height: 100px;
+    border-top: 2px solid rgb(46, 46, 46)
+}
+
+footer p{
+    color: aliceblue;
+    text-align: center;
+    top: 50%;
+    position: relative;
+}
+
+/*messages*/
+
+ul.messages {
+    padding: 0;
+}
+
+ul.messages li{
+
+    list-style: none;
+
+}
+
+/*paginação*/
+
+.pagination{
+    margin-bottom: 20px;
+}
+
+.step-links{
+    position: relative;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+.step-links .current{
+    margin-left: 5px;
+    margin-right: 5px;
+}
+
+/* login*/
+
+.auth-card{
+    margin-bottom: 3px;
+}
+
+/* */
+
+.change-form-p {
+    margin-top: 30px;
+    text-align: center;
+}
